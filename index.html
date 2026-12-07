@@ -539,6 +539,13 @@ input::placeholder,textarea::placeholder{color:#AFA69C}
   .venn-svg circle.ring{stroke-dashoffset:0}
   .venn-svg .pin{opacity:1}
 }
+/* 검색: H1 에 현장명, 출처 링크, 푸터 하위 페이지 */
+.hero h1 .h1-site{display:block;font-family:var(--sans);font-size:clamp(15px,1.7vw,19px);font-weight:600;letter-spacing:.06em;line-height:1.4;margin-bottom:12px;opacity:.9}
+.src a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.src a:hover,.src a:focus-visible{opacity:.75}
+.ftr-links{font-size:13px;line-height:1.9;margin:22px 0 0;opacity:.85}
+.ftr-links a{color:inherit;text-decoration:underline;text-underline-offset:3px;margin:0 3px}
+.ftr-links a:hover,.ftr-links a:focus-visible{opacity:.7}
 </style>
 </head>
 <body>
@@ -580,7 +587,7 @@ input::placeholder,textarea::placeholder{color:#AFA69C}
     </div>
     <div class="hero-in">
       <p class="hero-eb">YANGCHEON-GU · MOKDONG 557</p>
-      <h1>목동에서 내 집 마련,<br><em>아직 늦지 않았습니다</em></h1>
+      <h1><span class="h1-site">브라운스톤 목동</span>목동에서 내 집 마련,<br><em>아직 늦지 않았습니다</em></h1>
       <p class="hero-sub">9호선 염창역 역세권, 2027년 1월 입주 예정. 청약통장 없이 선착순으로 계약하실 수 있습니다.</p>
       <div class="hero-stats">
         <div class="hero-stat"><b class="num" data-count="85">85<small>세대</small></b><span>2개동 단지</span></div>
@@ -844,6 +851,7 @@ input::placeholder,textarea::placeholder{color:#AFA69C}
       </div>
       <p class="tx-note reveal">※ 납부계좌 — 우리은행 <span class="num nb">1005-704-934893</span> (예금주: 한국토지주택공사 수도권정비사업특별본부)<br>
       ※ 상기 계좌로 납부하지 아니한 분양대금은 인정되지 않습니다. 잔여 세대는 수시로 변동되므로 계약 가능 여부는 <span class="nb">1555-1087</span>로 문의해 주세요.</p>
+      <p class="tx-note src reveal">출처: <a href="https://www.applyhome.co.kr/" target="_blank" rel="noopener">청약Home 브라운스톤 목동 임의공급 입주자모집공고</a></p>
     </div>
   </div>
 
@@ -1034,6 +1042,7 @@ input::placeholder,textarea::placeholder{color:#AFA69C}
       <span>휴대전화 <a href="tel:010-4257-6655" class="nb" style="color:var(--cream)">010-4257-6655</a></span>
     </div>
 
+    <nav class="ftr-links" aria-label="브라운스톤 목동 안내">현장 안내 — <a href="/location/">입지환경</a> · <a href="/premium/">프리미엄·현장사진</a> · <a href="/unit/">평면도·분양가</a> · <a href="/guide/">계약안내</a> · <a href="/contact/">홍보관·방문예약</a></nav>
     <div class="ftr-note">
       ※ 본 홈페이지에 사용된 CG, 일러스트, 이미지 등은 소비자의 이해를 돕기 위해 제작된 것으로 실제와 다소 차이가 있을 수 있으며, 사업과정 및 실제 시공에 따라 변경될 수 있습니다.<br>
       ※ 본 홈페이지에 표기된 모든 개발계획 및 예정사항 등은 추후 관계기관 혹은 지자체의 사정에 따라 변경 또는 취소될 수 있습니다.<br>
