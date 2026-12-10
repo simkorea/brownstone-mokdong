@@ -92,7 +92,7 @@ module.exports = async (req, res) => {
             </table>
             <p style="margin-top:20px;color:#6E655C;font-size:12px;">
               브라운스톤 목동 분양 안내 ·
-              <a href="https://brownstone-mokdong.vercel.app" style="color:#8C6233;">홈페이지 바로가기</a>
+              <a href="https://brownstone.timeszip.com" style="color:#8C6233;">홈페이지 바로가기</a>
             </p>
           </div>
         `

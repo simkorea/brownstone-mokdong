@@ -33,4 +33,4 @@ Allow: /
 User-agent: Daum
 Allow: /
 
-Sitemap: https://brownstone-mokdong.vercel.app/sitemap.xml
+Sitemap: https://brownstone.timeszip.com/sitemap.xml
